@@ -17,7 +17,7 @@ actionlint = "1.7.12"
 shellcheck = "0.11.0"
 
 # Pins GitHub Actions to commit SHAs (see the update-gha task)
-pinact = "5.0.0"
+pinact = "5.0.2"
 
 [tasks.yaml-lint]
 description = "Lint every YAML file in the repository"
