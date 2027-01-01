@@ -24,8 +24,8 @@ cask "golint-sl" do
   end
 
   name "golint-sl"
-  desc "SpechtLabs Go linter collection for production code patterns."
-  homepage "https://golint.specht-labs.de"
+  desc "SpechtLabs Go linter collection for production code patterns"
+  homepage "https://golint.specht-labs.de/"
 
   livecheck do
     skip "Auto-generated on release."
@@ -39,5 +39,5 @@ cask "golint-sl" do
     end
   end
 
-  # No zap stanza required
+  zap :not_required
 end

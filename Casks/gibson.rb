@@ -24,7 +24,7 @@ cask "gibson" do
   end
 
   name "gibson"
-  desc "A retro neon SpechtLabs intro for your terminal, also served over SSH"
+  desc "Retro neon SpechtLabs intro for your terminal, also served over SSH"
   homepage "https://github.com/SpechtLabs/gibson"
 
   livecheck do
