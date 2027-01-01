@@ -24,8 +24,8 @@ cask "golint-sl" do
   end
 
   name "golint-sl"
-  desc "SpechtLabs Go linter collection for production code patterns."
-  homepage "https://golint.specht-labs.de"
+  desc "SpechtLabs Go linter collection for production code patterns"
+  homepage "https://golint.specht-labs.de/"
 
   livecheck do
     skip "Auto-generated on release."
@@ -33,11 +33,11 @@ cask "golint-sl" do
 
   binary "golint-sl"
 
-  postflight do
-    if OS.mac?
-      system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{staged_path}/golint-sl"]
+  postflight_steps do
+    on_macos do
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/golint-sl"]
     end
   end
 
-  # No zap stanza required
+  zap :not_required
 end

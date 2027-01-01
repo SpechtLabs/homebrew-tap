@@ -33,11 +33,11 @@ cask "sigil" do
 
   binary "sigil"
 
-  postflight do
-    if OS.mac?
-      system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{staged_path}/sigil"]
+  postflight_steps do
+    on_macos do
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/sigil"]
     end
   end
 
-  # No zap stanza required
+  zap :not_required
 end

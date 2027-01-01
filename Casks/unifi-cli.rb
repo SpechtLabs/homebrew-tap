@@ -25,7 +25,7 @@ cask "unifi-cli" do
 
   name "unifi-cli"
   desc "Your whole UniFi network from the terminal"
-  homepage "https://unifi-cli.specht-labs.de"
+  homepage "https://unifi-cli.specht-labs.de/"
 
   livecheck do
     skip "Auto-generated on release."
